@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nebula AI — a modern AI chat workspace.">
+  <title>Nebula AI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">✦</div>
+        <div>
+          <strong>Nebula</strong>
+          <span>AI Workspace</span>
+        </div>
+      </div>
+
+      <button id="newChat" class="new-chat">＋ New conversation</button>
+
+      <div class="section-label">Recent</div>
+      <div id="history" class="history"></div>
+
+      <div class="sidebar-bottom">
+        <button id="exportBtn" class="ghost-btn">↥ Export chat</button>
+        <button id="clearBtn" class="ghost-btn danger">⌫ Clear history</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="status">
+          <span id="statusDot" class="dot"></span>
+          <span id="statusText">Checking AI...</span>
+        </div>
+        <button id="themeBtn" class="icon-btn" title="Toggle theme">☾</button>
+      </header>
+
+      <section id="welcome" class="welcome">
+        <div class="eyebrow">AI • BUILD • EXPLORE</div>
+        <h1>What are we<br><em>building today?</em></h1>
+        <p>A focused AI workspace for ideas, code, research and problem-solving.</p>
+
+        <div class="suggestions">
+          <button data-prompt="Explain a complex technical concept in a simple way.">Explain something</button>
+          <button data-prompt="Give me 3 practical project ideas I can build this weekend.">Project ideas</button>
+          <button data-prompt="Help me debug a Python program step by step.">Debug code</button>
+          <button data-prompt="Create a concise learning roadmap for a modern CSE skill.">Make a roadmap</button>
+        </div>
+      </section>
+
+      <section id="chat" class="chat" aria-live="polite"></section>
+
+      <div class="composer-wrap">
+        <form id="composer" class="composer">
+          <textarea id="input" rows="1" placeholder="Message Nebula..." autocomplete="off"></textarea>
+          <div class="composer-footer">
+            <span>Enter to send • Shift + Enter for new line</span>
+            <button id="sendBtn" type="submit" class="send">↑</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
